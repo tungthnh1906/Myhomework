@@ -1,0 +1,25 @@
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 115%;
+    background-color:#D3D3D3;
+}
+nav ul li{
+    display: inline;
+    margin-right: 20px; /* tao khoanh cach giua cac uc */
+    color:blue;
+    background-color:aqua;
+
+}
+h1{
+    color:red;
+    font-size: larger;
+    font-style: italic;
+}
+footer p, span{
+    background-color: #16141463;
+    font-weight: bold;
+}
+img, span{
+    background-color: yellow;
+    
+}
